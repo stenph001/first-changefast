@@ -1,0 +1,95 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.24.2.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: A A, A, LIC=VGXG8-3I5Y0-BS3YX-HA3LJ-43UT6-6HMQ8
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.24.1
+Toolchain Path:  D:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.24.1
+Dialog DLL:      DCM.DLL V1.16.0.0
+Target DLL:      Segger\JL2CM3.dll V2.99.26.0
+Dialog DLL:      TCM.DLL V1.32.0.0
+ 
+<h2>Project:</h2>
+D:\下载\鲁宝给的代码\四摩擦完美代码 -发弹延迟 - 自动射击卡弹问题goubaUI - 防堵转 - 现用 - 加了前馈的 -阶跃跳变\MDK-ARM\standard_robot.uvprojx
+Project File Date:  03/11/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'standard_robot'
+compiling gimbal_task.c...
+..\application\referee.h(538): warning:  #1295-D: Deprecated declaration Get_chassis_power_limit - give arg types
+  extern uint16_t Get_chassis_power_limit();
+..\application\referee.h(539): warning:  #1295-D: Deprecated declaration GetEenmyColor - give arg types
+  extern uint8_t GetEenmyColor();
+..\application\referee.h(540): warning:  #1295-D: Deprecated declaration Get_shooter_42mm_speed_limit - give arg types
+  extern int16_t Get_shooter_42mm_speed_limit();
+..\application\referee.h(541): warning:  #1295-D: Deprecated declaration GetRobotID - give arg types
+  extern uint8_t GetRobotID();
+..\application\referee.h(542): warning:  #1295-D: Deprecated declaration GetHp - give arg types
+  extern uint8_t GetHp();
+..\application\referee.h(544): warning:  #1295-D: Deprecated declaration GetPowerBuffer - give arg types
+  extern float GetPowerBuffer();  //得到底盘实时缓存功率
+..\application\referee.h(545): warning:  #1295-D: Deprecated declaration GetRealPower - give arg types
+  extern float GetRealPower(); //得到底盘实时功率
+..\application\referee.h(546): warning:  #1295-D: Deprecated declaration GetPowerHeat - give arg types
+  extern int16_t GetPowerHeat();  //得到枪口热度
+..\application\referee.h(547): warning:  #1295-D: Deprecated declaration GetBullet - give arg types
+  extern int16_t GetBullet();  //获取发射弹量
+..\application\referee.h(548): warning:  #1295-D: Deprecated declaration bullet_speed - give arg types
+  extern float bullet_speed();
+..\application\INS_task.h(83): warning:  #815-D: type qualifier on return type is meaningless
+  extern const fp32 get_INS_angle_point_usual(void);
+..\application\shoot.h(202): warning:  #1295-D: Deprecated declaration mode_shoot_speed - give arg types
+  extern int16_t mode_shoot_speed();
+..\application\gimbal_task.c(366): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		if(fabsf(gimbal_motor->absolute_angle_set-gimbal_motor->absolute_angle)<0.00004)
+..\application\gimbal_task.c(471): warning:  #177-D: variable "last_s"  was declared but never referenced
+     	static uint16_t  last_s;
+..\application\gimbal_task.c(543): warning:  #177-D: variable "angle_set"  was declared but never referenced
+      static fp32 angle_set;
+..\application\gimbal_task.c(80): warning:  #177-D: function "GIMBAL_Set_Mode"  was declared but never referenced
+  static void GIMBAL_Set_Mode(Gimbal_Control_t *gimbal_set_mode);	
+..\application\gimbal_task.c(454): warning:  #177-D: function "gimbal_motor_relative_angle_control_auto"  was declared but never referenced
+  static void gimbal_motor_relative_angle_control_auto(Gimbal_Motor_t *gimbal_motor)
+..\application\gimbal_task.c: 17 warnings, 0 errors
+linking...
+Program Size: Code=91116 RO-data=5036 RW-data=1452 ZI-data=71612  
+FromELF: creating hex file...
+"standard_tpye_c\standard_tpye_c.axf" - 0 Error(s), 17 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM.CMSIS.5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.15.0.pack
+                Keil.STM32F4xx_DFP.2.15.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_standard_robot
+  D:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+  D:\keil5\ARM\PACK\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>
